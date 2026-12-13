@@ -1,0 +1,6 @@
+.venv/
+logs/
+datalake/
+__pycache__/
+.idea/
+.env
